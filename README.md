@@ -106,5 +106,3 @@ This ensures clean, readable, and maintainable business logic.
 - **XML (UI Layouts)**
 
 ---
-
-## Project Structure
